@@ -1,4 +1,3 @@
-
 import createHttpError from 'http-errors';
 import { Note } from '../models/note.js';
 
@@ -59,7 +58,7 @@ export const updateNote = async (req, res, next) => {
       req.params.noteId,
       req.body,
       {
-        new: true,
+        returnDocument: 'after',
         runValidators: true,
       },
     );
